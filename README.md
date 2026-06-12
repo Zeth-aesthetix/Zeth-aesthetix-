@@ -1,2 +1,18 @@
 # Zeth-aesthetix-
-🏋️ Fitness Coach | Strength &amp; Muscle Building  Helping people build strength, muscle, and discipline through evidence-based training.  • Strength Training • Muscle Hypertrophy • Fat Loss Coaching • Nutrition Guidance  "Consistency beats motivation."
+Building a stronger body, mind, and future.
+
+⚔️ Self Improvement🏋️ Strength Training📈 Entrepreneurship🎯 Discipline & Growth
+
+Every day is another opportunity to become stronger than yesterday.
+
+Currently focused on:
+
+Building muscle & strength
+
+Growing online businesses
+
+Learning new skills
+
+Becoming the best version of myself
+
+"Discipline over motivation."
